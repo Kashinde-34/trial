@@ -1,0 +1,10 @@
+{
+  "name": "Remix ChronoGrid",
+  "description": "Precision daily timetable tracker and un-dismissible alarm app for Android and iOS featuring engineering puzzles and camera household-object wake-up verification.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
